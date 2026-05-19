@@ -1,0 +1,173 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vcompare_and_swap
+Z0 !s110 1778720560
+!i10b 1
+!s100 z:eZk[d6GdoM;CJlSD<mb1
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+InC?DC3^e00Co7i6jCiUzf1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dE:/work/HDL/lab2_3
+Z4 w1778589359
+Z5 8E:/work/HDL/lab2_3/median.v
+Z6 FE:/work/HDL/lab2_3/median.v
+!i122 346
+L0 1 16
+Z7 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z8 !s108 1778720560.000000
+Z9 !s107 E:/work/HDL/lab2_3/median.v|
+Z10 !s90 -reportprogress|300|-work|work|-stats=none|E:/work/HDL/lab2_3/median.v|
+!i113 1
+Z11 o-work work
+Z12 tCvgOpt 0
+vmedian
+R0
+!i10b 1
+!s100 >73fVBNga554GdfoFjhX91
+R1
+IX5Bh?hZYFC>5A[zne4Vna0
+R2
+R3
+R4
+R5
+R6
+!i122 346
+L0 56 82
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+vpadding
+R0
+!i10b 1
+!s100 YHHnN[cGQ?eOITUjIcJ]?3
+R1
+IUoKkR6Yk[LT@Zg`8mXVFo0
+R2
+R3
+w1778607315
+8E:/work/HDL/lab2_3/padding.v
+FE:/work/HDL/lab2_3/padding.v
+!i122 349
+L0 1 51
+R7
+r1
+!s85 0
+31
+R8
+!s107 E:/work/HDL/lab2_3/padding.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/work/HDL/lab2_3/padding.v|
+!i113 1
+R11
+R12
+vSort3
+R0
+!i10b 1
+!s100 [Qh@TZP1NgQQZODBFO@P13
+R1
+I6Ig`YNjhE6BBY<QS]ML2W1
+R2
+R3
+R4
+R5
+R6
+!i122 346
+L0 18 37
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+n@sort3
+vsorting_network
+!s110 1778589000
+!i10b 1
+!s100 ]MUkU0E1WoNE>C8`X3IS:1
+R1
+Ilb?UigCYAVmGiF?ln;J0E0
+R2
+R3
+w1778588025
+R5
+R6
+!i122 205
+L0 3 108
+R7
+r1
+!s85 0
+31
+!s108 1778589000.000000
+R9
+R10
+!i113 1
+R11
+R12
+vtestbench
+R0
+!i10b 1
+!s100 zN]e3=gG[bdofT@lKZC>?3
+R1
+IclDLD1PQeC>k:TDMVjcPc2
+R2
+R3
+w1778580172
+8E:/work/HDL/lab2_3/top_tb.v
+FE:/work/HDL/lab2_3/top_tb.v
+!i122 348
+L0 1 37
+R7
+r1
+!s85 0
+31
+R8
+!s107 E:/work/HDL/lab2_3/top_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/work/HDL/lab2_3/top_tb.v|
+!i113 1
+R11
+R12
+vtop
+R0
+!i10b 1
+!s100 FThoKkz^dgTOeJA5GlRMN2
+R1
+I[B6mIYc@WX@Rlb3]oh5dm2
+R2
+R3
+w1778720556
+8E:/work/HDL/lab2_3/top.v
+FE:/work/HDL/lab2_3/top.v
+!i122 347
+L0 1 140
+R7
+r1
+!s85 0
+31
+R8
+!s107 E:/work/HDL/lab2_3/top.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/work/HDL/lab2_3/top.v|
+!i113 1
+R11
+R12
